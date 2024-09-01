@@ -1,5 +1,9 @@
 # Kokonut Protocol
 
+## Abstract
+
+This documentation describes block chain systems & rules of kokonut
+
 ## Version : 4
 
 ## Block
@@ -10,7 +14,15 @@
 
 ## Proven Of Work
 
-## Reduction Time
+## Mining
+
+### Status
+
+### Difficulty
+
+### Reward
+
+#### Reduction Time
 
 ## Node
 
@@ -21,6 +33,12 @@
 ### Light Node
 
 ## Transaction
+
+### Status
+
+### State Machine Diagram
+
+![image](https://github.com/user-attachments/assets/4074bdf3-f0f3-4794-be32-bf7e7492ce9f)
 
 ## Wallet
 
