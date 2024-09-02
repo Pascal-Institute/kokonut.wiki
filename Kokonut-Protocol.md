@@ -51,6 +51,7 @@ This documentation describes block chain systems & rules of kokonut
 ### Reward
 
 #### Reduction Time
+![image](https://github.com/user-attachments/assets/631d3d02-c8c6-491f-8ed0-073b11eb8fd5)
 
 ## Node
 
