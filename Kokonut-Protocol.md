@@ -1,5 +1,3 @@
-# Kokonut Protocol
-
 ## Abstract
 
 This documentation describes block chain systems & rules of kokonut
