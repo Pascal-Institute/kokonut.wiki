@@ -1,8 +1,8 @@
+## Version : 4
+
 ## Abstract
 
 This documentation describes block chain systems & rules of kokonut
-
-## Version : 4
 
 ## Block
 
