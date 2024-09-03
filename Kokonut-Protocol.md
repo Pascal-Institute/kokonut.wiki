@@ -65,13 +65,12 @@ It is called genesis block which follows below :
 
 * READY
 * MINING
-* CANCELED
 * FAILED
 * MINED
 
 ### State Machine Diagram
 
-![image](https://github.com/user-attachments/assets/9d319cc9-cd26-41ca-b67d-c3fd7006d131)
+![image](https://github.com/user-attachments/assets/d53c3d55-3678-4489-a250-5a7bea3d92ee)
 
 
 ### Difficulty
