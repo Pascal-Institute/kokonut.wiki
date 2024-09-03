@@ -27,8 +27,36 @@ This documentation describes block chain systems & rules of kokonut
 
 ### Genesis Block
 
-#### Structure
+It is called genesis block which follows below :
 
+- first block of chain
+- previousHash is "0"
+- reward is "0"
+- miner is "0000000000000000000000000000000000000000000000000000000000000000"
+- transactions is empty
+- difficulty is 0
+- nonce is 0
+- hash isn't made by SHA-256 Hash Algorithm. it is artificially generated.
+
+#### Structure
+```
+{ 
+  "version":4,
+  "index":0,
+  "previousHash":"0",
+  "timestamp":1725108420520,
+  "data":{
+    "reward":0.0,
+    "ticker":"KNT",
+    "miner":"0000000000000000000000000000000000000000000000000000000000000000",
+    "transactions":[],
+    "comment":"Navigate beyond computing oceans"
+   },
+  "difficulty":0,
+  "nonce":0,
+  "hash":"000000000000000000000000000000000000000000000000190282d71244ac7a"
+}
+```
 ## Proven Of Work
 
 ## Mining
