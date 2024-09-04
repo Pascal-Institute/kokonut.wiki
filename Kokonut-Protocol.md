@@ -31,7 +31,7 @@ It is called genesis block which follows below :
 
 - first block of chain
 - previousHash is "0"
-- reward is "0"
+- reward is 0
 - miner is "0000000000000000000000000000000000000000000000000000000000000000"
 - transactions is empty
 - difficulty is 0
